@@ -253,6 +253,7 @@ Not PE-specific, but frequently cited in investment committees and boardrooms.
 | [**Dakota Marketplace**](https://www.dakotamarketplace.com/) | LP/allocator intelligence for fundraising | Allocator profiles, mandate data, and fundraising intelligence. Used primarily by GPs raising capital. |
 | [**Altss**](https://altss.com/) | Family office intelligence | Real-time OSINT-based family office and UHNW allocator database. 9,000+ verified family offices globally. |
 | [**Extruct**](https://www.extruct.ai/) | Thesis-driven data enrichment | AI-powered company intelligence that enriches CRM data with pricing models, tech stacks, hiring signals, and expansion history. |
+| [**Kausate**](https://kausate.com) | Official-register company data for KYB and UBO | Real-time company data API connected directly to official registers, with global coverage. Company search and reports, shareholders and UBO, financials, original register documents, and monitoring webhooks. Paid; sandbox available. |
 
 ### 🥉 Tier 3: Public Market & Financial Data
 
