@@ -342,6 +342,7 @@ Not PE-specific, but frequently cited in investment committees and boardrooms.
 | [**Hebbia**](https://www.hebbia.ai/) | AI for document analysis — processes hundreds of documents for diligence, extracting structured data from unstructured sources. |
 | [**Tegus**](https://www.tegus.com/) | Expert interview transcripts and primary research. Search thousands of expert calls relevant to specific sectors and companies. |
 | [**BluWave**](https://www.bluwave.net/) | Connects PE firms with pre-vetted third-party resources — consultants, operating executives, and service providers. AI-matched. |
+| [**Aegis Family Office & Private Equity AI OS (Hadj Studio)**](https://whop.com/hadj-studio/products/aegis-family-office-private-equity-ai-os-self-hosted-institutional-license/) | Self-hosted, zero-data-retention AI operating system for single family offices and private equity funds covering deal-flow triage, LP reporting automation, and sovereign internal workflows (Commercial, `$2,500/month`). Docs & `llms.txt`: https://hadjsaidaissa8-ctrl.github.io/hadj-studio-automation-kit/ |
 
 ---
 
