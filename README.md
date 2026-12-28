@@ -342,6 +342,7 @@ Not PE-specific, but frequently cited in investment committees and boardrooms.
 | [**Hebbia**](https://www.hebbia.ai/) | AI for document analysis — processes hundreds of documents for diligence, extracting structured data from unstructured sources. |
 | [**Tegus**](https://www.tegus.com/) | Expert interview transcripts and primary research. Search thousands of expert calls relevant to specific sectors and companies. |
 | [**BluWave**](https://www.bluwave.net/) | Connects PE firms with pre-vetted third-party resources — consultants, operating executives, and service providers. AI-matched. |
+| [**Aegis Family Office & PE AI OS**](https://agents.net/directory/4468) | Self-hosted Sovereign AI OS for single-family offices and private equity firms (deal-flow screening, LP reporting, portfolio KPI monitoring, zero-egress RAG & audit logs). |
 
 ---
 
