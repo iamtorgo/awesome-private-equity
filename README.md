@@ -496,8 +496,7 @@ These reports are essential reading for every PE professional and typically publ
 | [**Mergers & Inquisitions PE Guide**](https://mergersandinquisitions.com/private-equity/) | Brian DeChesare's free articles and paid courses on PE recruiting, technicals, and career transitions. |
 | [**BIWS PE Interview Guide**](https://breakingintowallstreet.com/) | Detailed technical questions, practice LBOs, and case studies for PE interviews. |
 | [**PE Case Interviews (Crafting Cases)**](https://www.craftingcases.com/) | Frameworks for PE-specific case studies and investment memo exercises. |
-| [**Road to Offer 400 IB Technical Questions**](https://www.roadtooffer.com/tools/400-questions-investment-banking) | Free interactive practice bank covering accounting, valuation, DCF, M&A, and LBO technical interview questions. |
-| [**Road to Offer Paper LBO Practice**](https://www.roadtooffer.com/tools/paper-lbo-practice) | Free interactive paper LBO drills with step-by-step math checks and worked solutions for private equity interviews. |
+| [**Road to Offer Paper LBO Practice**](https://www.roadtooffer.com/tools/paper-lbo-practice) | Free interactive paper LBO drills with step-by-step math verification and worked solutions (freemium; paper LBO drills are free, paid plans available for full interview prep). |
 
 ### 🔎 Recruiting & Job Boards
 
